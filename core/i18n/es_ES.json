@@ -1,35 +1,32 @@
 {
+    "plugins\/htmldisplay\/core\/ajax\/htmldisplay.ajax.php": {
+        "401 - Accès non autorisé": "401 - Acceso no autorizado",
+        "Aucune méthode correspondante à : ": "Ningún método correspondiente a:",
+        "Impossible d\\'écrire dans : ": "No se puede escribir a:",
+        "Impossible de créer le dossier : ": "No se puede crear la carpeta:",
+        "Impossible de trouver l\\'équipement : ": "Incapaz de encontrar el equipo:"
+    },
     "plugins\/htmldisplay\/desktop\/php\/htmldisplay.php": {
         "401 - Accès non autorisé": "401 - Acceso no autorizado",
-        "Gestion": "Gestión",
+        "Activer": "Activar",
+        "Afficher le titre en version Dashboard": "Mostrar el título en la versión Dashboard",
+        "Afficher le titre en version Mobile": "Mostrar título en versión móvil",
         "Ajouter": "Añadir",
+        "Aucun": "Ninguna",
+        "Catégorie": "Categoría",
         "Configuration": "Configuración",
-        "Mes templates": "Mis plantillas",
-        "Rechercher": "Buscar",
-        "Icônes\/Images": "Íconos \/ Imágenes",
         "Configuration avancée": "Configuración avanzada",
-        "Sauvegarder": "Guardar",
-        "Supprimer": "Borrar",
-        "Equipement": "Dispositivos",
         "Dashboard": "Salpicadero",
+        "Equipement": "Dispositivos",
+        "Gestion": "Gestión",
+        "Icônes\/Images": "Íconos \/ Imágenes",
+        "Mes templates": "Mis plantillas",
         "Mobile": "Móvil",
         "Nom de l'équipement html": "Nombre del equipo html",
         "Objet parent": "Objeto padre",
-        "Aucun": "Ninguna",
-        "Catégorie": "Categoría",
-        "Activer": "Activar",
-        "Visible": "Visible",
-        "Afficher le titre en version Dashboard": "Mostrar el título en la versión Dashboard",
-        "Afficher le titre en version Mobile": "Mostrar título en versión móvil"
-    },
-    "plugins\/htmldisplay\/core\/ajax\/htmldisplay.ajax.php": {
-        "401 - Accès non autorisé": "401 - Acceso no autorizado",
-        "Impossible de trouver l\\'équipement : ": "Incapaz de encontrar el equipo:",
-        "Impossible de créer le dossier : ": "No se puede crear la carpeta:",
-        "Impossible d\\'écrire dans : ": "No se puede escribir a:",
-        "Aucune méthode correspondante à : ": "Ningún método correspondiente a:"
-    },
-    "info.json": {
-        "Plugin permettant de mettre du code HTML dans un widget équipement (permet par exemple de faire son propre menu pour les designs).": "Complemento que le permite poner código HTML en un widget de equipo (por ejemplo, le permite crear su propio menú de diseños)"
+        "Rechercher": "Buscar",
+        "Sauvegarder": "Guardar",
+        "Supprimer": "Borrar",
+        "Visible": "Visible"
     }
 }

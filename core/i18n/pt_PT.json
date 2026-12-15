@@ -1,35 +1,32 @@
 {
+    "plugins\/htmldisplay\/core\/ajax\/htmldisplay.ajax.php": {
+        "401 - Accès non autorisé": "401 - Acesso não autorizado",
+        "Aucune méthode correspondante à : ": "Aucune methode correspondante à :",
+        "Impossible d\\'écrire dans : ": "Não foi possível gravar em:",
+        "Impossible de créer le dossier : ": "Não foi possível criar a pasta:",
+        "Impossible de trouver l\\'équipement : ": "Não foi possível encontrar o equipamento:"
+    },
     "plugins\/htmldisplay\/desktop\/php\/htmldisplay.php": {
         "401 - Accès non autorisé": "401 - Acesso não autorizado",
-        "Gestion": "Gestão",
+        "Activer": "Ativar",
+        "Afficher le titre en version Dashboard": "Exibir o título na versão Dashboard",
+        "Afficher le titre en version Mobile": "Mostrar título na versão Mobile",
         "Ajouter": "Adicionar",
+        "Aucun": "Nemhum",
+        "Catégorie": "Categoria",
         "Configuration": "Configuração",
-        "Mes templates": "Meus modelos",
-        "Rechercher": "Pesquisa",
-        "Icônes\/Images": "Ícones \/ Imagens",
         "Configuration avancée": "Configuração avançada",
-        "Sauvegarder": "Salvar",
-        "Supprimer": "Remover",
-        "Equipement": "Equipamento",
         "Dashboard": "Painel de instrumentos",
+        "Equipement": "Equipamento",
+        "Gestion": "Gestão",
+        "Icônes\/Images": "Ícones \/ Imagens",
+        "Mes templates": "Meus modelos",
         "Mobile": "Móvel",
         "Nom de l'équipement html": "Nome do equipamento html",
         "Objet parent": "Objeto pai",
-        "Aucun": "Nemhum",
-        "Catégorie": "Categoria",
-        "Activer": "Ativar",
-        "Visible": "Visivél",
-        "Afficher le titre en version Dashboard": "Exibir o título na versão Dashboard",
-        "Afficher le titre en version Mobile": "Mostrar título na versão Mobile"
-    },
-    "plugins\/htmldisplay\/core\/ajax\/htmldisplay.ajax.php": {
-        "401 - Accès non autorisé": "401 - Acesso não autorizado",
-        "Impossible de trouver l\\'équipement : ": "Não foi possível encontrar o equipamento:",
-        "Impossible de créer le dossier : ": "Não foi possível criar a pasta:",
-        "Impossible d\\'écrire dans : ": "Não foi possível gravar em:",
-        "Aucune méthode correspondante à : ": "Aucune methode correspondante à :"
-    },
-    "info.json": {
-        "Plugin permettant de mettre du code HTML dans un widget équipement (permet par exemple de faire son propre menu pour les designs).": "Plugin que permite colocar código HTML em um widget de equipamento (permite, por exemplo, fazer seu próprio menu para designs)"
+        "Rechercher": "Pesquisa",
+        "Sauvegarder": "Salvar",
+        "Supprimer": "Remover",
+        "Visible": "Visivél"
     }
 }
