@@ -1,0 +1,18 @@
+{
+    ">**IMPORTANT**": ">**WICHTIG**",
+    ">Le plugin nécessite de savoir coder en HTML, Javascript et CSS, aucun support ne sera fourni par l'équipe Jeedom sur le code de votre widget.": ">Für das Plugin sind Kenntnisse in HTML, JavaScript und CSS erforderlich. Das Jeedom-Team bietet keinen Support für den Code Ihres Widgets an.",
+    ">Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte": ">Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.",
+    ">Pour rappel, les designs utilisent TOUJOURS la version dashboard du code (que vous soyez sur mobile ou desktop)": ">Zur Erinnerung: Die Designs verwenden IMMER die Dashboard-Version des Codes (unabhängig davon, ob Sie auf einem Mobilgerät oder einem Desktop-Computer arbeiten).",
+    "Changelog HTML Display": "Änderungsprotokoll (HTML-Anzeige)",
+    "Correction d'un soucis d'affichage avec les utilisateurs limités": "Behebung eines Anzeigefehlers bei Benutzern mit eingeschränkten Rechten",
+    "Correction de bugs avec les iframes": "Behebung von Fehlern bei iframes",
+    "Les cas d'utilisation peuvent être :": "Mögliche Anwendungsfälle sind:",
+    "Nouvelle présentation de la liste des objets": "Neue Darstellung der Liste der Objekte",
+    "Plugin HTML Display": "HTML-Anzeige-Plugin",
+    "Plugin très simple permettant de mettre le code HTML/Javascript/CSS que vous voulez sur sa tuile équipement.": "Ein sehr einfaches Plugin, mit dem Sie beliebigen HTML-/JavaScript-/CSS-Code auf die Kachel des Geräts einfügen können.",
+    "Préparation pour jeedom 4.4": "Vorbereitung auf Jeedom 4.4",
+    "Séparation de l'option \"Afficher le titre\" en \"Afficher le titre en version Dashboard\" et \"Afficher le titre en version Mobile\"": "Aufteilung der Option „Titel anzeigen“ in „Titel in der Dashboard-Version anzeigen“ und „Titel in der mobilen Version anzeigen“",
+    "Version initiale": "Erstversion",
+    "inclusion d'informations extérieures à Jeedom": "Einbindung von Informationen außerhalb von Jeedom",
+    "menu unique pour les designs": "Einheitliches Menü für die Designs"
+}

@@ -1,0 +1,18 @@
+{
+    ">**IMPORTANT**": ">**IMPORTANT**",
+    ">Le plugin nécessite de savoir coder en HTML, Javascript et CSS, aucun support ne sera fourni par l'équipe Jeedom sur le code de votre widget.": ">The plugin requires knowledge of HTML, JavaScript, and CSS; the Jeedom team will not provide any support regarding your widget's code.",
+    ">Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte": ">As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.",
+    ">Pour rappel, les designs utilisent TOUJOURS la version dashboard du code (que vous soyez sur mobile ou desktop)": ">As a reminder, designs ALWAYS use the dashboard version of the code (whether you're on mobile or desktop)",
+    "Changelog HTML Display": "Changelog HTML Display",
+    "Correction d'un soucis d'affichage avec les utilisateurs limités": "Fixed a display issue with restricted users",
+    "Correction de bugs avec les iframes": "Bug fixes related to iframes",
+    "Les cas d'utilisation peuvent être :": "Use cases may include:",
+    "Nouvelle présentation de la liste des objets": "New layout for the list of objects",
+    "Plugin HTML Display": "HTML Display Plugin",
+    "Plugin très simple permettant de mettre le code HTML/Javascript/CSS que vous voulez sur sa tuile équipement.": "A very simple plugin that lets you add any HTML, JavaScript, or CSS code you want to its device tile.",
+    "Préparation pour jeedom 4.4": "Preparing for Jeedom 4.4",
+    "Séparation de l'option \"Afficher le titre\" en \"Afficher le titre en version Dashboard\" et \"Afficher le titre en version Mobile\"": "Split the \"Show Title\" option into \"Show Title in Dashboard View\" and \"Show Title in Mobile View\"",
+    "Version initiale": "Initial version",
+    "inclusion d'informations extérieures à Jeedom": "Incorporating external information into Jeedom",
+    "menu unique pour les designs": "single menu for designs"
+}

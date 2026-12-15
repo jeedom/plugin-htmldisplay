@@ -1,0 +1,18 @@
+{
+    ">**IMPORTANT**": ">**IMPORTANTE**",
+    ">Le plugin nécessite de savoir coder en HTML, Javascript et CSS, aucun support ne sera fourni par l'équipe Jeedom sur le code de votre widget.": ">El complemento requiere conocimientos de programación en HTML, JavaScript y CSS; el equipo de Jeedom no ofrecerá asistencia técnica alguna en relación con el código de tu widget.",
+    ">Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte": ">Recuerda que, si no hay información sobre la actualización, es porque esta se refiere únicamente a la actualización de la documentación, la traducción o el texto.",
+    ">Pour rappel, les designs utilisent TOUJOURS la version dashboard du code (que vous soyez sur mobile ou desktop)": ">Recuerda que los diseños SIEMPRE utilizan la versión del código para el panel de control (tanto si utilizas un móvil como un ordenador).",
+    "Changelog HTML Display": "Registro de cambios: visualización en HTML",
+    "Correction d'un soucis d'affichage avec les utilisateurs limités": "Se ha corregido un problema de visualización con los usuarios con acceso limitado",
+    "Correction de bugs avec les iframes": "Corrección de errores con los iframes",
+    "Les cas d'utilisation peuvent être :": "Algunos ejemplos de uso pueden ser:",
+    "Nouvelle présentation de la liste des objets": "Nuevo diseño de la lista de objetos",
+    "Plugin HTML Display": "Complemento HTML Display",
+    "Plugin très simple permettant de mettre le code HTML/Javascript/CSS que vous voulez sur sa tuile équipement.": "Un complemento muy sencillo que te permite insertar el código HTML, JavaScript o CSS que desees en el mosaico del dispositivo.",
+    "Préparation pour jeedom 4.4": "Preparación para Jeedom 4.4",
+    "Séparation de l'option \"Afficher le titre\" en \"Afficher le titre en version Dashboard\" et \"Afficher le titre en version Mobile\"": "Separación de la opción «Mostrar el título» en «Mostrar el título en la versión del panel de control» y «Mostrar el título en la versión móvil»",
+    "Version initiale": "Versión inicial",
+    "inclusion d'informations extérieures à Jeedom": "Incorporación de información externa a Jeedom",
+    "menu unique pour les designs": "menú único para los diseños"
+}
