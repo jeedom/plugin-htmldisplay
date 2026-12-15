@@ -20,8 +20,8 @@
     "hasDependency": false,
     "hasOwnDeamon": false,
     "maxDependancyInstallTime": 0,
-    "changelog": "https:\/\/doc.jeedom.com\/#language#\/plugins\/programming\/htmldisplay\/changelog",
-    "documentation": "https:\/\/doc.jeedom.com\/#language#\/plugins\/programming\/htmldisplay\/",
+    "changelog": "https://doc.jeedom.com/plugins/programming/htmldisplay/#language#/changelog",
+    "documentation": "https://doc.jeedom.com/plugins/programming/htmldisplay/#language#/",
     "language": [
         "fr_FR",
         "en_US",
@@ -43,6 +43,6 @@
         "mobile",
         "v4"
     ],
-    "changelog_beta": "https:\/\/doc.jeedom.com\/#language#\/plugins\/programming\/htmldisplay\/beta\/changelog",
-    "documentation_beta": "https:\/\/doc.jeedom.com\/#language#\/plugins\/programming\/htmldisplay\/beta"
+    "changelog_beta": "https://doc.jeedom.com/plugins/programming/htmldisplay/beta/#language#/changelog",
+    "documentation_beta": "https://doc.jeedom.com/plugins/programming/htmldisplay/beta/#language#/"
 }
